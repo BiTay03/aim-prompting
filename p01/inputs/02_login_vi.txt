@@ -1,0 +1,1 @@
+Là người dùng, tôi muốn đăng nhập để vào trang quản trị. Đăng nhập đúng thì hệ thống trả về access token hết hạn sau 15 phút và refresh token hết hạn sau 7 ngày. Sai email hoặc mật khẩu thì trả mã 401. Mật khẩu phải được hash bằng bcrypt trước khi lưu.

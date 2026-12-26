@@ -1,0 +1,38 @@
+{
+  "status": "ok",
+  "criteria": [
+    {
+      "id": "AC-01",
+      "statement": "Đăng nhập đúng thì hệ thống trả về access token hết hạn sau 15 phút.",
+      "type": "functional",
+      "source_quote": "access token hết hạn sau 15 phút",
+      "testable": true,
+      "open_question": null
+    },
+    {
+      "id": "AC-02",
+      "statement": "Đăng nhập đúng thì hệ thống trả về refresh token hết hạn sau 7 ngày.",
+      "type": "functional",
+      "source_quote": "refresh token hết hạn sau 7 ngày",
+      "testable": true,
+      "open_question": null
+    },
+    {
+      "id": "AC-03",
+      "statement": "Đăng nhập sai email hoặc mật khẩu thì hệ thống trả mã 401.",
+      "type": "functional",
+      "source_quote": "Sai email hoặc mật khẩu thì trả mã 401",
+      "testable": true,
+      "open_question": null
+    },
+    {
+      "id": "AC-04",
+      "statement": "Mật khẩu được hash bằng bcrypt trước khi lưu.",
+      "type": "non_functional",
+      "source_quote": "Mật khẩu phải được hash bằng bcrypt trước khi lưu",
+      "testable": true,
+      "open_question": null
+    }
+  ],
+  "warnings": []
+}

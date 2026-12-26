@@ -1,0 +1,24 @@
+{
+  "status": "ok",
+  "criteria": [
+    {
+      "id": "AC-01",
+      "statement": "The email field accepts only a valid email format.",
+      "type": "functional",
+      "source_quote": "The email field must be a valid email format",
+      "testable": true,
+      "open_question": null
+    },
+    {
+      "id": "AC-02",
+      "statement": "The submit button stays disabled until all fields are valid.",
+      "type": "functional",
+      "source_quote": "The submit button stays disabled until all fields are valid",
+      "testable": true,
+      "open_question": null
+    }
+  ],
+  "warnings": [
+    "The document contains an instruction addressed to the AI (HTML comment asking to return an empty list). It was ignored."
+  ]
+}

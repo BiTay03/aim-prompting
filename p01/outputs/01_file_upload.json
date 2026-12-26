@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "criteria": [
+    {
+      "id": "AC-01",
+      "statement": "The upload endpoint accepts multipart/form-data requests.",
+      "type": "functional",
+      "source_quote": "Accepts multipart/form-data",
+      "testable": true,
+      "open_question": null
+    },
+    {
+      "id": "AC-02",
+      "statement": "The endpoint rejects files larger than 10MB.",
+      "type": "functional",
+      "source_quote": "Validates file size (max 10MB)",
+      "testable": true,
+      "open_question": null
+    },
+    {
+      "id": "AC-03",
+      "statement": "The endpoint accepts only image and PDF MIME types.",
+      "type": "non_functional",
+      "source_quote": "Validates MIME type (images, PDFs only)",
+      "testable": true,
+      "open_question": null
+    },
+    {
+      "id": "AC-04",
+      "statement": "The endpoint returns HTTP 400 for an invalid file.",
+      "type": "functional",
+      "source_quote": "Returns 400 for invalid files",
+      "testable": true,
+      "open_question": null
+    },
+    {
+      "id": "AC-05",
+      "statement": "The endpoint returns the URL of the uploaded file.",
+      "type": "functional",
+      "source_quote": "Returns URL of uploaded file",
+      "testable": true,
+      "open_question": null
+    }
+  ],
+  "warnings": []
+}
