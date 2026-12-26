@@ -3,27 +3,27 @@
   "criteria": [
     {
       "id": "AC-01",
-      "statement": "Trang tìm kiếm sách cho phép lọc kết quả theo tác giả.",
+      "statement": "Trang tìm kiếm sách cho phép lọc theo tác giả.",
       "type": "functional",
-      "source_quote": "cho phép lọc theo tác giả",
+      "source_quote": "Trang tìm kiếm sách cho phép lọc theo tác giả.",
       "testable": true,
       "open_question": null
     },
     {
       "id": "AC-02",
-      "statement": "Kết quả tìm kiếm hiển thị nhanh.",
+      "statement": "Kết quả tìm kiếm phải hiện ra thật nhanh.",
       "type": "non_functional",
       "source_quote": "Kết quả phải hiện ra thật nhanh",
       "testable": false,
-      "open_question": "Thời gian phản hồi tối đa chấp nhận được là bao nhiêu, đo ở mức tải và percentile nào?"
+      "open_question": "Thời gian tối đa để kết quả tìm kiếm hiển thị là bao nhiêu giây?"
     },
     {
       "id": "AC-03",
-      "statement": "Giao diện tìm kiếm dễ dùng.",
+      "statement": "Giao diện phải dễ dùng.",
       "type": "non_functional",
       "source_quote": "giao diện dễ dùng",
       "testable": false,
-      "open_question": "Tiêu chí nào chứng minh là dễ dùng, ví dụ người dùng mới hoàn thành việc lọc trong bao nhiêu bước?"
+      "open_question": "Tiêu chí cụ thể nào được dùng để xác định giao diện là dễ dùng?"
     }
   ],
   "warnings": []
